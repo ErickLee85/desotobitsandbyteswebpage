@@ -45,8 +45,8 @@
     <link rel="shortcut icon" href="../images/favicon.ico" type="image/x-icon">
     
     <!-- Fonts & Styles -->
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="blog.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="blog.css?v=3">
     <link rel="stylesheet" href="../styles.css">
     <script>
         document.documentElement.classList.add('fonts-loading');
@@ -95,6 +95,23 @@
             }
         },
         "blogPost": [
+            {
+                "@type": "BlogPosting",
+                "headline": "Did AI Crack RSA-2048 Encryption? No. Here's What Really Happened",
+                "description": "A rumor said AI had cracked RSA-2048. It hadn't. Here's what two AI labs really found, what's hype, and why your data is still safe today.",
+                "url": "https://www.desotobitsandbytes.com/blog/did-ai-crack-rsa-2048-encryption.html",
+                "datePublished": "2026-12-13",
+                "dateModified": "2026-12-13",
+                "author": {
+                    "@type": "Person",
+                    "name": "Erick"
+                },
+                "image": "https://www.desotobitsandbytes.com/images/hacker.jpeg",
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Desoto Bits & Bytes"
+                }
+            },
             {
                 "@type": "BlogPosting",
                 "headline": "Your Data Is Leaving the Building: The Business Case for On-Premise AI",
@@ -318,8 +335,8 @@
             },
             {
                 "@type": "BlogPosting",
-                "headline": "Why Your Business Needs a Website in 2026",
-                "description": "No website? You're invisible. Here's why that's costing you more than you think.",
+                "headline": "Why Your Business Needs a Website, Even When Word of Mouth Works",
+                "description": "A happy customer recommends you, and the person they told looks you up before they call. Here's why your business needs a website, and three things to do this week.",
                 "url": "https://www.desotobitsandbytes.com/blog/why-your-business-needs-a-website.html",
                 "datePublished": "2026-01-14",
                 "dateModified": "2026-01-14",
@@ -337,7 +354,7 @@
     }
     </script>
 </head>
-<body class="blog-page">
+<body class="blog-page mag-page">
     <!-- Header -->
     <header>
         <div class="top-div">
@@ -429,125 +446,75 @@
     </div>
 
     <main>
-        <!-- Blog Hero -->
-        <!-- <section class="blog-hero">
-            <div class="blog-hero-content">
-                <span class="blog-label">Our Blog</span>
-                <h1>Insights & Ideas</h1>
-                <p>Straight talk about building software that actually works for your business.</p>
+        <div class="front">
+            <div class="mag-issue">
+                <span>Desoto Bits &amp; Bytes</span>
+                <span class="mag-issue-optional">Software &middot; Websites &middot; AI</span>
+                <span>Olive Branch, Mississippi</span>
             </div>
-        </section> -->
 
-        <!-- Recently Released Section -->
-        <section class="recent-posts-section" aria-labelledby="recent-posts-heading">
-            <h2 id="recent-posts-heading" class="section-title">Latest Blog Articles</h2>
-            <hr style="margin-bottom: 25px;">
-            <p class="section-subtitle">Fresh off the keyboard. Here's what we've been writing about lately.</p>
-            <div class="recent-posts-grid">
-                <!-- Featured Post (Large) - On-Premise AI -->
-                <article class="featured-post-wrapper">
-                    <a href="on-premise-ai-for-business.html" class="featured-post" aria-label="Read article: Your Data Is Leaving the Building: The Business Case for On-Premise AI">
-                        <figure class="featured-post-image">
-                            <div class="featured-post-placeholder">
-                                <img src="../images/web_servers.jpg" alt="Private on-premise AI running on business-owned hardware" >
-                            </div>
-                        </figure>
-                        <div class="featured-post-content">
-                            <div class="post-meta">
-                                <span class="post-author">
-                                    <img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-main" >
-                                </span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-11-13" class="post-date">Nov 13, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span>10 min read</span>
-                            </div>
+            <div class="front-masthead">
+                <h1 class="front-title">The Bits &amp; Bytes Blog</h1>
+                <p class="front-tagline">Straight talk about building software that actually works for your business.</p>
+            </div>
+
+            <!-- Latest: lead story plus the next three. Update when a new post is published. -->
+            <section class="front-top" aria-labelledby="latest-heading">
+                <h2 id="latest-heading" class="visually-hidden">Latest articles</h2>
+                <a href="did-ai-crack-rsa-2048-encryption.html" class="front-lead">
+                    <figure>
+                        <img src="../images/hacker.jpeg" alt="A person in a dark hoodie typing at a desk with three monitors showing green code." fetchpriority="high">
+                    </figure>
+                    <p class="mag-kicker">Security &middot; AI &amp; Automation</p>
+                    <h3>Did AI Crack RSA-2048 Encryption? No. Here's What Really Happened</h3>
+                    <p class="front-deck">A rumor said AI had cracked RSA-2048. It hadn't. Here's what two AI labs really found, what's hype, and why your data is still safe today.</p>
+                    <p class="front-meta"><time datetime="2026-12-13">December 13, 2026</time><span><span class="visually-hidden">Reading time: </span>8 min read</span></p>
+                </a>
+                <div class="front-briefs">
+                    <p class="front-briefs-title">More recent</p>
+                    <a href="on-premise-ai-for-business.html" class="front-brief">
+                        <div>
+                            <p class="mag-kicker">AI &amp; Automation &middot; Business</p>
                             <h3>Your Data Is Leaving the Building: The Business Case for On-Premise AI</h3>
-                            <p>Every prompt your team types into a public AI tool leaves your building. Here's how on-premise AI works, what it really costs, who it's for, and how to tell if your business is ready for it.</p>
-                            <span class="post-category">AI &amp; Automation</span>
-                             <span class="post-category">Business</span>
+                            <p class="front-meta"><time datetime="2026-11-13">November 13, 2026</time><span><span class="visually-hidden">Reading time: </span>8 min read</span></p>
                         </div>
+                        <img src="../images/web_servers.jpg" alt="" width="96" height="96" loading="lazy">
                     </a>
-                </article>
-
-                <!-- Side Posts Stack -->
-                <div class="side-posts">
-                    <!-- Side Post 1 - LLM Cost Trap -->
-                    <a href="llm-cost-trap-hiring-developer.html" class="side-post" aria-label="Read article: The LLM Cost Trap: Why Relying on AI Can Cost More Than Hiring a Developer">
-                        <div class="side-post-image">
-                            <div class="side-post-placeholder">
-                                <img src="../images/trending_up_1.jpg" alt="Trending cost chart representing rising LLM pricing"  style="width: 100%; height: 100%; object-fit: cover;">
-                            </div>
+                    <a href="llm-cost-trap-hiring-developer.html" class="front-brief">
+                        <div>
+                            <p class="mag-kicker">Business &middot; AI &amp; Automation</p>
+                            <h3>The LLM Cost Trap: Why Relying on AI Can Cost More Than Hiring a Developer</h3>
+                            <p class="front-meta"><time datetime="2026-05-06">May 6, 2026</time><span><span class="visually-hidden">Reading time: </span>6 min read</span></p>
                         </div>
-                        <div class="side-post-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-05-06" class="post-date">May 6, 2026</time>
-                            </div>
-                            <h4>The LLM Cost Trap: Why Relying on AI Can Cost More Than Hiring a Developer</h4>
-                            <p>LLM pricing is getting more expensive, less predictable, and harder to justify for many businesses.</p>
-                        </div>
+                        <img src="../images/trending_up_1.jpg" alt="" width="96" height="96" loading="lazy">
                     </a>
-
-                    <!-- Side Post 2 - AI Agents -->
-                    <a href="how-ai-agents-save-time-in-sales-support-and-operations.html" class="side-post" aria-label="Read article: How AI Agents Save Time in Sales, Support, and Operations">
-                        <div class="side-post-image">
-                            <div class="side-post-placeholder">
-                                <img src="../images/office_env.jpg" alt="AI agents helping sales, support, and operations teams"  style="width: 100%; height: 100%; object-fit: cover;">
-                            </div>
+                    <a href="how-ai-agents-save-time-in-sales-support-and-operations.html" class="front-brief">
+                        <div>
+                            <p class="mag-kicker">AI &amp; Automation</p>
+                            <h3>How AI Agents Save Time in Sales, Support, and Operations</h3>
+                            <p class="front-meta"><time datetime="2026-04-29">April 29, 2026</time><span><span class="visually-hidden">Reading time: </span>5 min read</span></p>
                         </div>
-                        <div class="side-post-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-04-29" class="post-date">Apr 29, 2026</time>
-                            </div>
-                            <h4>How AI Agents Save Time in Sales, Support, and Operations</h4>
-                            <p>If your team is drowning in follow-ups, repetitive support work, and operational busywork, AI agents can give those hours back.</p>
-                        </div>
+                        <img src="../images/office_env.jpg" alt="" width="96" height="96" loading="lazy">
                     </a>
-
-                    <!-- Side Post 3 - Website Performance -->
-                    <a href="website-performance-optimization.html" class="side-post" aria-label="Read article: Your Slow Website Is Costing You Customers">
-                        <div class="side-post-image">
-                            <div class="side-post-placeholder">
-                                <img src="../images/speed.png" alt="Website performance optimization"  style="width: 100%; height: 100%; object-fit: cover;">
-                            </div>
-                        </div>
-                        <div class="side-post-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-04-15" class="post-date">Apr 15, 2026</time>
-                            </div>
-                            <h4>Your Slow Website Is Costing You Customers</h4>
-                            <p>Every second your site takes to load, you're losing visitors and the revenue they would've brought with them.</p>
-                        </div>
-                    </a>
-
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- All Blog Posts Section -->
-        <section class="all-posts-section" aria-labelledby="all-posts-heading">
-            <h2 id="all-posts-heading" class="section-title">All blog posts</h2>
-            <p class="section-subtitle">Tips, insights, and real talk about building software that works.</p>
-            
-            <!-- Search and Filter -->
-            <div class="blog-controls">
-                <div class="blog-search">
-                    <input type="text" id="blogSearch" class="blog-search-input" placeholder="Search articles..." aria-label="Search blog posts">
-                    <button class="search-clear" id="searchClear" aria-label="Clear search" style="display: none;">
-                        <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px" fill="#666">
-                            <path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/>
-                        </svg>
-                    </button>
-                    <button class="search-btn" aria-label="Search">
-                        <svg xmlns="http://www.w3.org/2000/svg" height="22px" viewBox="0 -960 960 960" width="22px" fill="#666">
-                            <path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/>
-                        </svg>
-                    </button>
+            <section class="front-all" aria-labelledby="all-posts-heading">
+                <div class="front-all-head">
+                    <h2 id="all-posts-heading">All articles</h2>
+                    <div class="blog-search">
+                        <input type="text" id="blogSearch" class="blog-search-input" placeholder="Search articles..." aria-label="Search blog posts">
+                        <button class="search-clear" id="searchClear" aria-label="Clear search" style="display: none;">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px" fill="#666">
+                                <path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/>
+                            </svg>
+                        </button>
+                        <button class="search-btn" aria-label="Search">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="22px" viewBox="0 -960 960 960" width="22px" fill="#666">
+                                <path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/>
+                            </svg>
+                        </button>
+                    </div>
                 </div>
                 <div class="blog-filters">
                     <button class="filter-btn active" data-filter="all">All</button>
@@ -556,340 +523,187 @@
                     <button class="filter-btn" data-filter="mobile-development">Mobile Development</button>
                     <button class="filter-btn" data-filter="business">Business</button>
                     <button class="filter-btn" data-filter="seo">SEO</button>
+                    <button class="filter-btn" data-filter="security">Security</button>
                 </div>
-            </div>
-            
-            <div class="no-results" id="noResults" style="display: none;">
-                <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#ccc">
-                    <path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/>
-                </svg>
-                <p>No posts found matching your search.</p>
-                <button class="reset-filters-btn" id="resetFilters">Clear filters</button>
-            </div>
-            
-            <div class="all-posts-grid" role="list">
-                <!-- Blog Card - On-Premise AI -->
-                <article class="blog-card-wrapper" role="listitem" data-category="ai-automation business" data-title="Your Data Is Leaving the Building: The Business Case for On-Premise AI" data-description="Every prompt your team types into a public AI tool leaves your building. Here's how on-premise AI works, what it really costs, who it's for, and how to tell if your business is ready for it.">
-                    <a href="on-premise-ai-for-business.html" class="blog-card" aria-label="Read article: Your Data Is Leaving the Building: The Business Case for On-Premise AI">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/web_servers.jpg" alt="Private on-premise AI running on business-owned hardware" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-11-13" class="post-date">November 13, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 10 min read</span>
-                            </div>
+
+                <div class="no-results" id="noResults" style="display: none;">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#ccc">
+                        <path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/>
+                    </svg>
+                    <p>No posts found matching your search.</p>
+                    <button class="reset-filters-btn" id="resetFilters">Clear filters</button>
+                </div>
+
+                <div class="all-posts-grid" role="list">
+                    <article class="blog-card-wrapper" role="listitem" data-category="security ai-automation" data-title="Did AI Crack RSA-2048 Encryption? No. Here's What Really Happened" data-description="A rumor said AI had cracked RSA-2048. It hadn't. Here's what two AI labs really found, what's hype, and why your data is still safe today.">
+                        <a href="did-ai-crack-rsa-2048-encryption.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/hacker.jpeg" alt="A person in a dark hoodie typing at a desk with three monitors showing green code." loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">Security &middot; AI &amp; Automation</p>
+                            <h3>Did AI Crack RSA-2048 Encryption? No. Here's What Really Happened</h3>
+                            <p class="front-deck">A rumor said AI had cracked RSA-2048. It hadn't. Here's what two AI labs really found, what's hype, and why your data is still safe today.</p>
+                            <p class="front-meta"><time datetime="2026-12-13">December 13, 2026</time><span><span class="visually-hidden">Reading time: </span>8 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="ai-automation business" data-title="Your Data Is Leaving the Building: The Business Case for On-Premise AI" data-description="Every prompt your team types into a public AI tool leaves your building. Here's how on-premise AI works, what it really costs, who it's for, and how to tell if your business is ready for it.">
+                        <a href="on-premise-ai-for-business.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/web_servers.jpg" alt="Private on-premise AI running on business-owned hardware" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">AI &amp; Automation &middot; Business</p>
                             <h3>Your Data Is Leaving the Building: The Business Case for On-Premise AI</h3>
-                            <p>Every prompt your team types into a public AI tool leaves your building. Here's how on-premise AI works, what it really costs, who it's for, and how to tell if your business is ready for it.</p>
-                            <span class="post-category">AI &amp; Automation</span>
-                             <span class="post-category">Business</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- Blog Card - LLM Cost Trap -->
-                <article class="blog-card-wrapper" role="listitem" data-category="business ai-automation" data-title="The LLM Cost Trap: Why Relying on AI Can Cost More Than Hiring a Developer" data-description="LLM pricing is getting more expensive, less predictable, and harder to justify for many businesses. Here's why relying too heavily on AI can cost more than hiring a developer in the first place.">
-                    <a href="llm-cost-trap-hiring-developer.html" class="blog-card" aria-label="Read article: The LLM Cost Trap: Why Relying on AI Can Cost More Than Hiring a Developer">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/trending_up_1.jpg" alt="Trending cost chart representing rising LLM pricing" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-05-06" class="post-date">May 6, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 9 min read</span>
-                            </div>
+                            <p class="front-deck">Every prompt your team types into a public AI tool leaves your building. Here's how on-premise AI works, what it really costs, who it's for, and how to tell if your business is ready for it.</p>
+                            <p class="front-meta"><time datetime="2026-11-13">November 13, 2026</time><span><span class="visually-hidden">Reading time: </span>8 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="business ai-automation" data-title="The LLM Cost Trap: Why Relying on AI Can Cost More Than Hiring a Developer" data-description="LLM pricing is getting more expensive, less predictable, and harder to justify for many businesses. Here's why relying too heavily on AI can cost more than hiring a developer in the first place.">
+                        <a href="llm-cost-trap-hiring-developer.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/trending_up_1.jpg" alt="Trending cost chart representing rising LLM pricing" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">Business &middot; AI &amp; Automation</p>
                             <h3>The LLM Cost Trap: Why Relying on AI Can Cost More Than Hiring a Developer</h3>
-                            <p>LLM pricing is getting more expensive, less predictable, and harder to justify for many businesses. Here's why relying too heavily on AI can cost more than hiring a developer in the first place.</p>
-                            <span class="post-category">Business</span>
-                             <span class="post-category">AI &amp; Automation</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- Blog Card - AI Agents -->
-                <article class="blog-card-wrapper" role="listitem" data-category="ai-automation" data-title="How AI Agents Save Time in Sales, Support, and Operations" data-description="If your team is drowning in follow-ups, repetitive support work, and operational busywork, AI agents can give those hours back.">
-                    <a href="how-ai-agents-save-time-in-sales-support-and-operations.html" class="blog-card" aria-label="Read article: How AI Agents Save Time in Sales, Support, and Operations">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/office_env.jpg" alt="AI agents helping sales, support, and operations teams" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-04-29" class="post-date">April 29, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 8 min read</span>
-                            </div>
+                            <p class="front-deck">LLM pricing is getting more expensive, less predictable, and harder to justify for many businesses. Here's why relying too heavily on AI can cost more than hiring a developer in the first place.</p>
+                            <p class="front-meta"><time datetime="2026-05-06">May 6, 2026</time><span><span class="visually-hidden">Reading time: </span>6 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="ai-automation" data-title="How AI Agents Save Time in Sales, Support, and Operations" data-description="If your team is drowning in follow-ups, repetitive support work, and operational busywork, AI agents can give those hours back.">
+                        <a href="how-ai-agents-save-time-in-sales-support-and-operations.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/office_env.jpg" alt="AI agents helping sales, support, and operations teams" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">AI &amp; Automation</p>
                             <h3>How AI Agents Save Time in Sales, Support, and Operations</h3>
-                            <p>If your team is drowning in follow-ups, repetitive support work, and operational busywork, AI agents can give those hours back.</p>
-                            <span class="post-category">AI &amp; Automation</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- Blog Card - Website Performance Optimization -->
-                <article class="blog-card-wrapper" role="listitem" data-category="business" data-title="Your Slow Website Is Costing You Customers" data-description="Every second your site takes to load, you're losing visitors—and the revenue they would've brought with them.">
-                    <a href="website-performance-optimization.html" class="blog-card" aria-label="Read article: Your Slow Website Is Costing You Customers">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/speed.png" alt="Website performance optimization" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-04-15" class="post-date">April 15, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 8 min read</span>
-                            </div>
+                            <p class="front-deck">If your team is drowning in follow-ups, repetitive support work, and operational busywork, AI agents can give those hours back.</p>
+                            <p class="front-meta"><time datetime="2026-04-29">April 29, 2026</time><span><span class="visually-hidden">Reading time: </span>5 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="business" data-title="Your Slow Website Is Costing You Customers" data-description="Every second your site takes to load, you're losing visitors—and the revenue they would've brought with them.">
+                        <a href="website-performance-optimization.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/speed.png" alt="Website performance optimization" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">Business</p>
                             <h3>Your Slow Website Is Costing You Customers</h3>
-                            <p>Every second your site takes to load, you're losing visitors—and the revenue they would've brought with them.</p>
-                            <span class="post-category">Business</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- Blog Card - Custom PM Software -->
-                <article class="blog-card-wrapper" role="listitem" data-category="business" data-title="Why You Should Ditch Generic Project Management Software" data-description="You're paying monthly for a tool that doesn't match how your team actually works. There's a better way—and it comes with AI built around your data.">
-                    <a href="custom-project-management-software.html" class="blog-card" aria-label="Read article: Why You Should Ditch Generic Project Management Software">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/custom-pm-software.jpg" alt="Custom project management software with AI" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-03-31" class="post-date">March 31, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 9 min read</span>
-                            </div>
+                            <p class="front-deck">Every second your site takes to load, you're losing visitors—and the revenue they would've brought with them.</p>
+                            <p class="front-meta"><time datetime="2026-04-15">April 15, 2026</time><span><span class="visually-hidden">Reading time: </span>6 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="business" data-title="Why You Should Ditch Generic Project Management Software" data-description="You're paying monthly for a tool that doesn't match how your team actually works. There's a better way—and it comes with AI built around your data.">
+                        <a href="custom-project-management-software.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/custom-pm-software.jpg" alt="Custom project management software with AI" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">Business</p>
                             <h3>Why You Should Ditch Generic Project Management Software</h3>
-                            <p>You're paying monthly for a tool that doesn't match how your team actually works. There's a better way—and it comes with AI built around your data.</p>
-                            <span class="post-category">Business</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- Blog Card - AI Tasks to Automate -->
-                <article class="blog-card-wrapper" role="listitem" data-category="ai-automation" data-title="5 Time-Draining Tasks AI Can Automate for Your Business Today" data-description="Your team is spending hours on work a machine could handle in seconds. Here's where to start—and what you'll actually save.">
-                    <a href="ai-tasks-your-business-should-automate.html" class="blog-card" aria-label="Read article: 5 Time-Draining Tasks AI Can Automate for Your Business Today">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/ai-automation-tasks.jpg" alt="AI automation saving business time" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-03-24" class="post-date">March 24, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 8 min read</span>
-                            </div>
+                            <p class="front-deck">You're paying monthly for a tool that doesn't match how your team actually works. There's a better way—and it comes with AI built around your data.</p>
+                            <p class="front-meta"><time datetime="2026-03-31">March 31, 2026</time><span><span class="visually-hidden">Reading time: </span>7 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="ai-automation" data-title="5 Time-Draining Tasks AI Can Automate for Your Business Today" data-description="Your team is spending hours on work a machine could handle in seconds. Here's where to start—and what you'll actually save.">
+                        <a href="ai-tasks-your-business-should-automate.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/ai-automation-tasks.jpg" alt="AI automation saving business time" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">AI & Automation</p>
                             <h3>5 Time-Draining Tasks AI Can Automate for Your Business Today</h3>
-                            <p>Your team is spending hours on work a machine could handle in seconds. Here's where to start—and what you'll actually save.</p>
-                            <span class="post-category">AI & Automation</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- Blog Card - Outgrown Microsoft Excel -->
-                <article class="blog-card-wrapper" role="listitem" data-category="business" data-title="5 Signs Your Business Has Outgrown Microsoft Excel" data-description="Excel got you here. But it can't take you where you're going. Here's how to know when it's time to upgrade to real software.">
-                    <a href="outgrown-microsoft-excel.html" class="blog-card" aria-label="Read article: 5 Signs Your Business Has Outgrown Microsoft Excel">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/excel.avif" alt="Business outgrowing Microsoft Excel spreadsheets" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-03-06" class="post-date">March 6, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 8 min read</span>
-                            </div>
+                            <p class="front-deck">Your team is spending hours on work a machine could handle in seconds. Here's where to start—and what you'll actually save.</p>
+                            <p class="front-meta"><time datetime="2026-03-24">March 24, 2026</time><span><span class="visually-hidden">Reading time: </span>6 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="business" data-title="5 Signs Your Business Has Outgrown Microsoft Excel" data-description="Excel got you here. But it can't take you where you're going. Here's how to know when it's time to upgrade to real software.">
+                        <a href="outgrown-microsoft-excel.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/excel.avif" alt="Business outgrowing Microsoft Excel spreadsheets" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">Business</p>
                             <h3>5 Signs Your Business Has Outgrown Microsoft Excel</h3>
-                            <p>Excel got you here. But it can't take you where you're going. Here's how to know when it's time to upgrade to real software.</p>
-                            <span class="post-category">Business</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- Blog Card - Why You Need a CRM -->
-                <article class="blog-card-wrapper" role="listitem" data-category="business" data-title="Why You Need a CRM" data-description="Spreadsheets aren't a strategy. If you're still managing customers manually, you're losing deals you don't even know about.">
-                    <a href="why-you-need-a-crm.html" class="blog-card" aria-label="Read article: Why You Need a CRM">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/crm-business.jpg" alt="CRM customer relationship management for business" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-02-25" class="post-date">February 25, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 7 min read</span>
-                            </div>
+                            <p class="front-deck">Excel got you here. But it can't take you where you're going. Here's how to know when it's time to upgrade to real software.</p>
+                            <p class="front-meta"><time datetime="2026-03-06">March 6, 2026</time><span><span class="visually-hidden">Reading time: </span>6 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="business" data-title="Why You Need a CRM" data-description="Spreadsheets aren't a strategy. If you're still managing customers manually, you're losing deals you don't even know about.">
+                        <a href="why-you-need-a-crm.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/crm-business.jpg" alt="CRM customer relationship management for business" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">Business</p>
                             <h3>Why You Need a CRM (And What It's Costing You Not to Have One)</h3>
-                            <p>Spreadsheets aren't a strategy. If you're still managing customers manually, you're losing deals you don't even know about.</p>
-                            <span class="post-category">Business</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- Blog Card - Semantic HTML for SEO -->
-                <article class="blog-card-wrapper" role="listitem" data-category="seo" data-title="The Importance of Semantic HTML for SEO" data-description="Your website might look great on the outside—but if it's a pile of divs on the inside, search engines have no idea what they're looking at.">
-                    <a href="semantic-html-for-seo.html" class="blog-card" aria-label="Read article: The Importance of Semantic HTML for SEO">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/organic_seo.webp" alt="Semantic HTML structure for SEO" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-02-16" class="post-date">February 16, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 7 min read</span>
-                            </div>
+                            <p class="front-deck">Spreadsheets aren't a strategy. If you're still managing customers manually, you're losing deals you don't even know about.</p>
+                            <p class="front-meta"><time datetime="2026-02-25">February 25, 2026</time><span><span class="visually-hidden">Reading time: </span>6 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="seo" data-title="The Importance of Semantic HTML for SEO" data-description="Your website might look great on the outside—but if it's a pile of divs on the inside, search engines have no idea what they're looking at.">
+                        <a href="semantic-html-for-seo.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/organic_seo.webp" alt="Semantic HTML structure for SEO" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">SEO</p>
                             <h3>The Importance of Semantic HTML for SEO</h3>
-                            <p>Your website might look great on the outside—but if it's a pile of divs on the inside, search engines have no idea what they're looking at.</p>
-                            <span class="post-category">SEO</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- Blog Card - AI Integration -->
-                <article class="blog-card-wrapper" role="listitem" data-category="ai-automation" data-title="Integrating AI Into Your Business: The No-Hype Guide" data-description="AI agents, database automation, workflow optimization—here's what actually works and how to put it to use without burning cash.">
-                    <a href="integrating-ai-into-your-business.html" class="blog-card" aria-label="Read article: Integrating AI Into Your Business">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/marquee/happy_employees.jpg" alt="AI integration for business automation" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-02-11" class="post-date">February 11, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 9 min read</span>
-                            </div>
+                            <p class="front-deck">Your website might look great on the outside—but if it's a pile of divs on the inside, search engines have no idea what they're looking at.</p>
+                            <p class="front-meta"><time datetime="2026-02-16">February 16, 2026</time><span><span class="visually-hidden">Reading time: </span>5 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="ai-automation" data-title="Integrating AI Into Your Business: The No-Hype Guide" data-description="AI agents, database automation, workflow optimization—here's what actually works and how to put it to use without burning cash.">
+                        <a href="integrating-ai-into-your-business.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/marquee/happy_employees.jpg" alt="AI integration for business automation" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">AI & Automation</p>
                             <h3>Integrating AI Into Your Business: The No-Hype Guide</h3>
-                            <p>AI agents, database automation, workflow optimization—here's what actually works and how to put it to use without burning cash.</p>
-                            <span class="post-category">AI & Automation</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- Blog Card - MVP Guide -->
-                <article class="blog-card-wrapper" role="listitem" data-category="startups" data-title="How to Build an MVP on a Budget" data-description="Stop overthinking. Start building. Your practical guide to launching an MVP without draining your savings.">
-                    <a href="mvp-guide-for-entrepreneurs.html" class="blog-card" aria-label="Read article: Building an MVP for Your Business Idea on a Budget">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/mvp-guide.jpg" alt="MVP development guide for entrepreneurs" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-02-06" class="post-date">February 6, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 8 min read</span>
-                            </div>
+                            <p class="front-deck">AI agents, database automation, workflow optimization—here's what actually works and how to put it to use without burning cash.</p>
+                            <p class="front-meta"><time datetime="2026-02-11">February 11, 2026</time><span><span class="visually-hidden">Reading time: </span>6 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="startups" data-title="How to Build an MVP on a Budget" data-description="Stop overthinking. Start building. Your practical guide to launching an MVP without draining your savings.">
+                        <a href="mvp-guide-for-entrepreneurs.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/mvp-guide.jpg" alt="MVP development guide for entrepreneurs" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">Startups</p>
                             <h3>How to Build an MVP on a Budget</h3>
-                            <p>Stop overthinking. Start building. Your practical guide to launching an MVP without draining your savings.</p>
-                            <span class="post-category">Startups</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- Blog Card - Mobile App Mistakes -->
-                <article class="blog-card-wrapper" role="listitem" data-category="mobile-development" data-title="7 Mobile App Mistakes That Cost Companies Thousands" data-description="Most apps fail within their first year. Here's why—and how to make sure yours doesn't.">
-                    <a href="mobile-app-mistakes-companies-make.html" class="blog-card" aria-label="Read article: 7 Mobile App Mistakes That Cost Companies Thousands">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/mobile_app_ss.jpg" alt="Mobile app development mistakes" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-01-29" class="post-date">January 29, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 9 min read</span>
-                            </div>
+                            <p class="front-deck">Stop overthinking. Start building. Your practical guide to launching an MVP without draining your savings.</p>
+                            <p class="front-meta"><time datetime="2026-02-06">February 6, 2026</time><span><span class="visually-hidden">Reading time: </span>5 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="mobile-development" data-title="7 Mobile App Mistakes That Cost Companies Thousands" data-description="Most apps fail within their first year. Here's why—and how to make sure yours doesn't.">
+                        <a href="mobile-app-mistakes-companies-make.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/mobile_app_ss.jpg" alt="Mobile app development mistakes" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">Mobile Development</p>
                             <h3>7 Mobile App Mistakes That Cost Companies Thousands</h3>
-                            <p>Most apps fail within their first year. Here's why—and how to make sure yours doesn't.</p>
-                            <span class="post-category">Mobile Development</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- Blog Card - DIY vs Developer -->
-                <article class="blog-card-wrapper" role="listitem" data-category="business" data-title="DIY Website Builder vs. Hiring a Developer: The Honest Truth" data-description="Wix looks cheap until you realize what you're actually paying for.">
-                    <a href="diy-website-builder-vs-hiring-a-developer.html" class="blog-card" aria-label="Read article: DIY Website Builder vs. Hiring a Developer">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/software_dev.jpg" alt="Professional web development comparison" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-01-21" class="post-date">January 21, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 5 min read</span>
-                            </div>
+                            <p class="front-deck">Most apps fail within their first year. Here's why—and how to make sure yours doesn't.</p>
+                            <p class="front-meta"><time datetime="2026-01-29">January 29, 2026</time><span><span class="visually-hidden">Reading time: </span>6 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="business" data-title="DIY Website Builder vs. Hiring a Developer: The Honest Truth" data-description="Wix looks cheap until you realize what you're actually paying for.">
+                        <a href="diy-website-builder-vs-hiring-a-developer.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/software_dev.jpg" alt="Professional web development comparison" loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">Business</p>
                             <h3>DIY Website Builder vs. Hiring a Developer: The Honest Truth</h3>
-                            <p>Wix looks cheap until you realize what you're actually paying for.</p>
-                            <span class="post-category">Business</span>
-                        </div>
-                    </a>
-                </article>
+                            <p class="front-deck">Wix looks cheap until you realize what you're actually paying for.</p>
+                            <p class="front-meta"><time datetime="2026-01-21">January 21, 2026</time><span><span class="visually-hidden">Reading time: </span>5 min read</span></p>
+                        </a>
+                    </article>
+                    <article class="blog-card-wrapper" role="listitem" data-category="business" data-title="Why Your Business Needs a Website, Even When Word of Mouth Works" data-description="A happy customer recommends you, and the person they told looks you up before they call. Here's why your business needs a website, and three things to do this week.">
+                        <a href="why-your-business-needs-a-website.html" class="blog-card">
+                            <figure class="blog-card-image">
+                                <img src="../images/company_building.jpg" alt="A glass-fronted office building with its street number clearly visible on a sunny day." loading="lazy">
+                            </figure>
+                            <p class="mag-kicker">Business</p>
+                            <h3>Why Your Business Needs a Website, Even When Word of Mouth Works</h3>
+                            <p class="front-deck">A happy customer recommends you, and the person they told looks you up before they call. Here's why your business needs a website, and three things to do this week.</p>
+                            <p class="front-meta"><time datetime="2026-01-14">January 14, 2026</time><span><span class="visually-hidden">Reading time: </span>5 min read</span></p>
+                        </a>
+                    </article>
+                </div>
+            </section>
+        </div>
 
-                <!-- Blog Card - Why Your Business Needs a Website -->
-                <article class="blog-card-wrapper" role="listitem" data-category="business" data-title="Why Your Business Needs a Website in 2026" data-description="No website? You're invisible. Here's why that's costing you more than you think.">
-                    <a href="why-your-business-needs-a-website.html" class="blog-card" aria-label="Read article: Why Your Business Needs a Website in 2026">
-                        <figure class="blog-card-image">
-                            <div class="blog-card-placeholder">
-                                <img src="../images/company_building.jpg" alt="Modern office building representing business growth through digital presence" >
-                            </div>
-                        </figure>
-                        <div class="blog-card-content">
-                            <div class="post-meta">
-                                <span class="post-author"><img src="../images/erick.webp" alt="Erick - Author" class="author-avatar-mini" >Erick</span>
-                                <span class="meta-dot" aria-hidden="true">•</span>
-                                <time datetime="2026-01-14" class="post-date">January 14, 2026</time>
-                                <span class="post-read-time"><span class="visually-hidden">Reading time:</span> 3 min read</span>
-                            </div>
-                            <h3>Why Your Business Needs a Website in 2026</h3>
-                            <p>No website? You're invisible. Here's why that's costing you more than you think.</p>
-                            <span class="post-category">Business</span>
-                        </div>
-                    </a>
-                </article>
-
-                <!-- More blog cards will go here as we add posts -->
-            </div>
-        </section>
-
-        <!-- CTA Section -->
-        <!-- <section class="blog-cta-section">
-            <div class="blog-cta-content">
-                <h2>Ready to Build Something?</h2>
-                <p>Let's talk about your project.</p>
-                <a href="../contact/index.html" class="btn-primary">Get Started</a>
-            </div>
-        </section> -->
          <div class="contact-overlay" id="contactOverlay">
         <div class="contact-form-panel" id="contactFormPanel">
             <button class="contact-close-btn" id="contactCloseBtn" aria-label="Close contact form">

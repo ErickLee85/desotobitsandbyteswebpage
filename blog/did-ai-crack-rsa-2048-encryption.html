@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="RSA-2048 cracked, did AI break encryption, encryption vulnerability, post-quantum cryptography, lattice-based encryption, elliptic curve cryptography explained, is encryption safe, crypto-agility, secure software development Olive Branch MS">
+    <meta name="author" content="Erick Crowne">
+    <meta name="description" content="AI labs found weaknesses in encryption math, but RSA-2048 wasn't cracked. What happened, what's hype, and what's still safe.">
+    <meta name="robots" content="index, follow">
+    <title>Did AI Crack RSA-2048 Encryption? No. Here's What Happened</title>
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.desotobitsandbytes.com/blog/did-ai-crack-rsa-2048-encryption.html">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.desotobitsandbytes.com/blog/did-ai-crack-rsa-2048-encryption.html">
+    <meta property="og:title" content="Did AI Crack RSA-2048 Encryption? No. Here's What Really Happened">
+    <meta property="og:description" content="AI labs found weaknesses in encryption math, but RSA-2048 wasn't cracked. What happened, what's hype, and what's still safe.">
+    <meta property="og:image" content="https://www.desotobitsandbytes.com/images/hacker.jpeg">
+    <meta property="og:image:width" content="1344">
+    <meta property="og:image:height" content="756">
+    <meta property="og:site_name" content="Desoto Bits & Bytes">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-13">
+    <meta property="article:modified_time" content="2026-12-13">
+    <meta property="article:author" content="Erick Crowne">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://www.desotobitsandbytes.com/blog/did-ai-crack-rsa-2048-encryption.html">
+    <meta name="twitter:title" content="Did AI Crack RSA-2048 Encryption? No. Here's What Really Happened">
+    <meta name="twitter:description" content="AI labs found weaknesses in encryption math, but RSA-2048 wasn't cracked. What happened, what's hype, and what's still safe.">
+    <meta name="twitter:image" content="https://www.desotobitsandbytes.com/images/hacker.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="shortcut icon" href="../images/favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="blog.css?v=3">
+    <link rel="stylesheet" href="../styles.css">
+    <script>
+        document.documentElement.classList.add('fonts-loading');
+        (document.fonts && document.fonts.ready
+            ? Promise.race([document.fonts.ready, new Promise(function (r) { setTimeout(r, 2000); })])
+            : Promise.resolve()
+        ).then(function () { document.documentElement.classList.remove('fonts-loading'); });
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Did AI Crack RSA-2048 Encryption? No. Here's What Really Happened",
+        "description": "AI labs found weaknesses in encryption math, but RSA-2048 wasn't cracked. What happened, what's hype, and what's still safe.",
+        "image": "https://www.desotobitsandbytes.com/images/hacker.jpeg",
+        "mainEntityOfPage": "https://www.desotobitsandbytes.com/blog/did-ai-crack-rsa-2048-encryption.html",
+        "author": {
+            "@type": "Person",
+            "name": "Erick Crowne",
+            "jobTitle": "Founder & Lead Developer",
+            "url": "https://www.desotobitsandbytes.com/about/"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Desoto Bits & Bytes",
+            "url": "https://www.desotobitsandbytes.com/"
+        },
+        "datePublished": "2026-12-13",
+        "dateModified": "2026-12-13"
+    }
+    </script>
+</head>
+<body class="blog-page mag-page">
+    <main>
+        <div class="mag">
+            <div class="mag-issue">
+                <a href="/">Desoto Bits &amp; Bytes</a>
+                <a href="/blog">The Blog</a>
+                <span class="mag-issue-optional"><time datetime="2026-12-13">Dec 13, 2026</time></span>
+            </div>
+
+            <div class="mag-head">
+                <p class="mag-kicker">Security &middot; AI &amp; Automation</p>
+                <h1>Did AI Crack RSA-2048 Encryption? No. Here's What Really Happened</h1>
+                <p class="mag-deck">Two AI labs found weaknesses in the math behind encryption, and the rumor mill did the rest. Here's what's real, what's hype, and why your data is still safe.</p>
+                <div class="mag-byline">
+                    <img src="../images/erick.webp" alt="Erick Crowne" width="56" height="56">
+                    <div>
+                        <p class="mag-byline-name">By <a href="/about">Erick Crowne</a></p>
+                        <p class="mag-byline-meta">Published <time datetime="2026-12-13">December 13, 2026</time> &middot; 8 min read</p>
+                    </div>
+                </div>
+            </div>
+
+            <figure class="mag-cover">
+                <img src="../images/hacker.jpeg" alt="A person in a dark hoodie typing at a desk with three monitors showing green code." width="1344" height="756" fetchpriority="high">
+                <figcaption>The rumor was a lone AI cracking the internet's locks overnight. The reporting tells a calmer story.</figcaption>
+            </figure>
+
+            <div class="mag-layout">
+                <article class="mag-body">
+
+                    <!-- WRITER: This story was still moving on Dec 13, 2026. Check for newer developments before publishing, and re-read the New York Times and City A.M. reports, which are cited here secondhand. -->
+                    <!-- WRITER: The opener is the news itself. If a client called or texted you about this story, one line about that conversation would make a stronger first paragraph. -->
+                    <p class="mag-dropcap">For about a week, the internet was sure an AI had cracked RSA-2048, the encryption that guards your bank login and most of the web. It hadn't.</p>
+
+                    <p>Something real did happen, though. Two AI labs found weaknesses in the math behind other kinds of encryption, and the NSA told government agencies to speed up their upgrades.</p>
+
+                    <p>I build software that depends on this math every day. So I read the reporting, and I'll walk you through what's true, what's hype, and what you should do about it.</p>
+
+                    <aside class="mag-note" aria-labelledby="tldr-title">
+                        <p class="mag-note-label">The short version</p>
+                        <h2 id="tldr-title">Three things to know</h2>
+                        <ul class="mag-list">
+                            <li><strong>RSA-2048 was not cracked.</strong> That was a rumor. NPR reported that the research doesn't affect RSA.</li>
+                            <li><strong>The findings are real but limited.</strong> One is a theoretical attack on a newer kind of encryption. The other involves weaknesses the labs haven't described in public.</li>
+                            <li><strong>Your data is safe today.</strong> No working attack has been reported. The lesson is to build software that can swap its locks.</li>
+                        </ul>
+                    </aside>
+
+                    <h2>How encryption works, in plain English</h2>
+
+                    <p>Encryption rests on math that's easy to do and brutally hard to undo. Think of mixing two colors of paint. Blending takes seconds, and un-mixing is impossible.</p>
+
+                    <h3>Public and private keys</h3>
+
+                    <p>Most of the web uses public-key encryption. Picture a padlock anyone can snap shut, but only you hold the key that opens it.</p>
+
+                    <p>The padlock is your public key. The key in your pocket is your private key. That's how your browser sets up a secure connection with a website it has never met.</p>
+
+                    <p>RSA is the oldest and best-known version of this idea. "2048" is the size of the key in bits. Bigger keys are harder to attack.</p>
+
+                    <h3>Elliptic curve cryptography</h3>
+
+                    <p>Elliptic curve cryptography, or ECC, is a newer design that does the same job with smaller keys. It protects HTTPS, messaging apps, phone logins, and crypto wallets.</p>
+
+                    <p>Here's the idea. Start at a point on a curve and hop along it a secret number of times. Your private key is the number of hops, and your public key is where you landed.</p>
+
+                    <p>Anyone can see the start and the finish. That tells them almost nothing about the hop count.</p>
+
+                    <p>ECC and RSA share one known long-term weakness. A large enough quantum computer, a new kind of machine that doesn't exist at that scale yet, could solve their math quickly.</p>
+
+                    <h3>Lattice-based cryptography</h3>
+
+                    <p>Lattice-based cryptography is the next generation, designed to survive quantum computers. It belongs to a family called post-quantum cryptography.</p>
+
+                    <p>Picture graph paper with a grid of dots. Pick a random spot and find the nearest dot. On paper, that's easy.</p>
+
+                    <p>Now give the grid hundreds of dimensions and twist it. The same puzzle becomes absurdly hard. Your private key is a good set of directions through the grid, and your public key is a scrambled version of it.</p>
+
+                    <h2>What happened</h2>
+
+                    <p>Two separate things happened in the same week, and the headlines blurred them together. Here they are, one at a time.</p>
+
+                    <h3>Story one: the lattice papers</h3>
+
+                    <p>On November 30, Anthropic released a set of research papers. <a href="https://www.opb.org/article/2026/12/01/anthropic-finds-a-way-to-crack-lattice-based-encryption-in-theory/" target="_blank" rel="noopener">NPR reported</a> that one describes a theoretical way to attack lattice-based encryption.</p>
+
+                    <p>The word that matters is theoretical. Three independent researchers told NPR the attack is completely impractical, because it would need a quantum computer far larger than anything that could be built.</p>
+
+                    <p>NPR also reported that the results affect only lattice-based encryption, not RSA. Anthropic said the work has no practical, real-world consequences for today's security systems.</p>
+
+                    <h3>Story two: the joint disclosure</h3>
+
+                    <p>That same week, the NSA urged operators of national security systems to speed up their move to post-quantum cryptography. Then, on December 5, Anthropic and OpenAI published a joint statement.</p>
+
+                    <p><a href="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" target="_blank" rel="noopener">As reported by BleepingComputer</a>, the statement said this:</p>
+
+                    <ul class="mag-list">
+                        <li>Researchers at each company independently found weaknesses in cryptography that secures the internet today.</li>
+                        <li>They used unreleased AI models and reported the findings to the U.S. government.</li>
+                        <li>The weaknesses are part of the underlying math, not newly introduced flaws.</li>
+                        <li>The findings don't pose an immediate threat to the public.</li>
+                        <li>They don't affect the post-quantum standards from NIST, the U.S. agency that sets them.</li>
+                        <li>They're unrelated to the lattice papers from story one.</li>
+                    </ul>
+
+                    <p>The companies didn't say which algorithms are involved, and they're withholding the technical details. Both said they're speeding up their own upgrades.</p>
+
+                    <h3>What we still don't know</h3>
+
+                    <p>The affected algorithm hasn't been confirmed. The reporting points toward elliptic curve cryptography, but it isn't settled.</p>
+
+                    <ul class="mag-list">
+                        <li><a href="https://futurism.com/artificial-intelligence/ai-labs-breakthrough-threatens-todays-encryption" target="_blank" rel="noopener">Futurism</a>, citing the New York Times, reported a vulnerability in a weaker version of ECC, with severity unknown.</li>
+                        <li>BleepingComputer reported that Google Chrome will stop trusting certain certificates that use a common curve called P-256 on March 15, 2027. It's unclear whether that decision is related.</li>
+                        <li><a href="https://www.cityam.com/anthropic-clamps-down-on-claude-over-ai-encryption-fears/" target="_blank" rel="noopener">City A.M.</a> reported that Anthropic restricted its users from researching new ways to break security systems, and that other labs paused encryption research at the NSA's request.</li>
+                    </ul>
+
+                    <p>Details are still coming out. Treat any article that sounds certain, including this one, as a snapshot.</p>
+
+                    <h2>So was RSA-2048 cracked?</h2>
+
+                    <p>No. Nothing in the reporting says RSA-2048 was cracked, and nothing describes a working attack on any system in use today.</p>
+
+                    <p>The rumor came first. BleepingComputer described days of speculation that an unreleased AI model had cracked RSA-2048. What arrived instead were four theoretical research papers, with no immediate effect on existing standards.</p>
+
+                    <p>That gap drew widespread criticism. It also raised a fair question.</p>
+
+                    <h3>Was it a publicity stunt?</h3>
+
+                    <p>Some people think so, and I understand why. I'll give you both sides.</p>
+
+                    <p><strong>Why people suspect it.</strong> The rollout was dramatic, with days of speculation before any details and theory-only papers after the big claims. Both labs sell AI products, so attention helps them.</p>
+
+                    <p><strong>Why it's probably not that simple.</strong> The NSA issued its own warning, and a second, competing lab reported similar findings independently. The government has reportedly stepped in. Those things are hard to stage.</p>
+
+                    <p>The sources I've read don't establish anyone's motive. I don't know, and neither do the people who sound sure. You can decide for yourself.</p>
+
+                    <h3>What the experts said</h3>
+
+                    <p>The experts NPR interviewed were split, and both views are worth hearing.</p>
+
+                    <p>MIT computer scientist Vinod Vaikuntanathan told NPR the lattice findings shouldn't cause panic over systems like banking. He called the attack very, very theoretical.</p>
+
+                    <p>Scott Aaronson, a computer scientist at the University of Texas at Austin, was more worried. He told NPR the findings hint at a weakness that technology may eventually exploit.</p>
+
+                    <blockquote class="mag-pullquote">
+                        <p>Nothing was cracked. What changed is how fast the math is being tested.</p>
+                    </blockquote>
+
+                    <h2>Why your data is still safe today</h2>
+
+                    <p>Your data is protected by several layers, and none of them has been shown to fail. Here's why I'm not losing sleep.</p>
+
+                    <ul class="mag-list">
+                        <li><strong>No working attack exists.</strong> Every finding reported so far is theoretical or undisclosed. Nobody has reported a real system being read.</li>
+                        <li><strong>RSA wasn't touched.</strong> Per NPR, the lattice results don't affect it.</li>
+                        <li><strong>The workhorse isn't in question.</strong> Once a secure connection is set up, your actual data is scrambled with a different kind of encryption, such as AES-256. It isn't part of this story.</li>
+                        <li><strong>There's a backup plan.</strong> <a href="https://csrc.nist.gov/projects/post-quantum-cryptography" target="_blank" rel="noopener">NIST</a> finalized three post-quantum standards in 2024, and they don't all rely on lattices. In 2025 it chose a fourth, called HQC, built on different math.</li>
+                        <li><strong>Locks can be swapped.</strong> Researchers quoted by NPR recommended combining methods built on different math, and designing systems so one method can be replaced quickly.</li>
+                    </ul>
+
+                    <p>Think of a castle with a moat, walls, and guards. A question about one wall doesn't mean the castle falls.</p>
+
+                    <p>There is one honest reason to plan ahead. An attacker can record encrypted traffic today and hope to read it years from now. Security people call this "harvest now, decrypt later."</p>
+
+                    <p>That matters for secrets that must stay secret for ten years or more, like medical and legal records. It's a reason to plan your upgrades. It isn't a reason to panic.</p>
+
+                    <div class="mag-callout">
+                        <p>The real lesson is crypto-agility: building software so you can change the locks without rebuilding the door.</p>
+                    </div>
+
+                    <h2>Next steps: five things worth doing</h2>
+
+                    <p>Nothing is on fire. This is a good moment to find out how adaptable your software is, and these steps work no matter who built it.</p>
+
+                    <ol class="mag-steps">
+                        <li>
+                            <div>
+                                <h3>List where your software uses encryption</h3>
+                                <p>Website connections, logins, stored passwords, VPNs, databases, and backups. You can't upgrade what you haven't found.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <h3>Ask your vendors one question</h3>
+                                <p>"What's your plan for post-quantum cryptography?" A good vendor has an answer. A blank stare tells you something too.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <h3>Flag your long-lived data</h3>
+                                <p>Mark anything that must stay private for ten years or more. That's the data to protect first.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <h3>Never use homemade encryption</h3>
+                                <p>Use standard, well-reviewed libraries, and keep them updated. Most of these upgrades will arrive as ordinary software updates.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <h3>Treat lock changes as routine maintenance</h3>
+                                <p>Ask whoever builds your software how hard it would be to swap an encryption method. The answer should be "a config change," not "a rewrite."</p>
+                            </div>
+                        </li>
+                    </ol>
+
+                    <p>If your team pastes sensitive documents into public AI tools, that's a bigger risk today than anything in this story. I covered it in <a href="on-premise-ai-for-business.html">the business case for on-premise AI</a>.</p>
+
+                    <div class="mag-cta">
+                        <h2>Not sure how adaptable your software is?</h2>
+                        <p>You don't need to rebuild anything this week. If you'd like to know how your app handles encryption and how easily it could change, I'll look at it with you. Free consultation, straight answers, no pressure.</p>
+                        <a href="/contact" class="mag-btn">Start a conversation</a>
+                        <p class="mag-cta-alt">Or call <a href="tel:16629321047">(662) 932-1047</a></p>
+                    </div>
+
+                    <p class="mag-disclosure">Full disclosure: I build <a href="/web-applications">web applications</a>, <a href="/api">APIs</a>, and <a href="/ai_integration">AI integrations</a> for a living, and that work uses AI tools from companies like the ones in this story. I can't make any system immune to future attacks, and nobody honest can. What I can do is build software that's ready to adapt.</p>
+
+                    <h2>Common questions</h2>
+
+                    <h3>Is my bank account at risk?</h3>
+
+                    <p>No. No working attack on banking systems has been reported. An MIT computer scientist told NPR the lattice findings shouldn't cause panic over systems like banking.</p>
+
+                    <h3>Is RSA-2048 cracked?</h3>
+
+                    <p>No. That was speculation before the research came out. NPR reported that the published results don't affect RSA.</p>
+
+                    <h3>What is post-quantum cryptography?</h3>
+
+                    <p>It's encryption designed to hold up against quantum computers, which could one day solve the math behind RSA and ECC. NIST published the first standards in 2024.</p>
+
+                    <h3>Do I need to do anything today?</h3>
+
+                    <p>Keep your software updated and work through the five steps above. If you store data that must stay private for many years, start planning your upgrade now.</p>
+
+                    <section class="mag-author" aria-labelledby="author-title">
+                        <img src="../images/erick.webp" alt="Erick Crowne, founder of Desoto Bits &amp; Bytes." width="88" height="88" loading="lazy">
+                        <div>
+                            <p class="mag-author-label">About the author</p>
+                            <h2 id="author-title">Erick Crowne</h2>
+                            <p>Erick is the founder and lead developer of Desoto Bits &amp; Bytes, a veteran-owned software studio in Olive Branch, Mississippi. A U.S. Army combat veteran with two deployments to Iraq, he has spent the last five years building websites, web and mobile apps, and AI tools for businesses across DeSoto County, Memphis, and the Mid-South.</p>
+                            <p><a href="/about">More about Erick</a></p>
+                        </div>
+                    </section>
+
+                    <section class="mag-sources" aria-labelledby="sources-title">
+                        <h2 id="sources-title">Sources</h2>
+                        <ol>
+                            <li><a href="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" target="_blank" rel="noopener">BleepingComputer, "Anthropic, OpenAI confirm flaws in cryptography securing the internet"</a> (Dec 5, 2026): the joint statement, the NSA warning, the RSA-2048 speculation, and Chrome's certificate change.</li>
+                            <li><a href="https://www.opb.org/article/2026/12/01/anthropic-finds-a-way-to-crack-lattice-based-encryption-in-theory/" target="_blank" rel="noopener">NPR via OPB, "Anthropic has found a theoretical way to crack advanced encryption"</a> (Dec 1, 2026): the lattice research and expert reaction.</li>
+                            <li><a href="https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools" target="_blank" rel="noopener">NPR Morning Edition, "NSA says AI labs have discovered vulnerabilities in encryption tools"</a> (Dec 4, 2026).</li>
+                            <li><a href="https://futurism.com/artificial-intelligence/ai-labs-breakthrough-threatens-todays-encryption" target="_blank" rel="noopener">Futurism, "AI labs breakthrough threatens today's encryption"</a> (Dec 8, 2026): its account of New York Times reporting on elliptic curve cryptography.</li>
+                            <li><a href="https://www.cityam.com/anthropic-clamps-down-on-claude-over-ai-encryption-fears/" target="_blank" rel="noopener">City A.M., "Anthropic clamps down on Claude over AI encryption fears"</a> (Dec 9, 2026).</li>
+                            <li><a href="https://csrc.nist.gov/projects/post-quantum-cryptography" target="_blank" rel="noopener">NIST, Post-Quantum Cryptography project</a>: the published standards.</li>
+                        </ol>
+                    </section>
+
+                </article>
+
+                <aside class="mag-rail" aria-label="More articles">
+                    <div class="mag-rail-inner">
+                        <section class="mag-rail-section" aria-labelledby="rail-related">
+                            <h2 class="mag-rail-title" id="rail-related">Related reading</h2>
+                            <ul class="mag-rail-list">
+                                <li>
+                                    <a href="integrating-ai-into-your-business.html">
+                                        <span class="mag-rail-cat">AI & Automation</span>
+                                        <span class="mag-rail-headline">Integrating AI Into Your Business: The No-Hype Guide</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="ai-tasks-your-business-should-automate.html">
+                                        <span class="mag-rail-cat">AI & Automation</span>
+                                        <span class="mag-rail-headline">5 Time-Draining Tasks AI Can Automate for Your Business Today</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="website-performance-optimization.html">
+                                        <span class="mag-rail-cat">Business</span>
+                                        <span class="mag-rail-headline">Your Slow Website Is Costing You Customers</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </section>
+
+                        <section class="mag-rail-section" aria-labelledby="rail-latest">
+                            <h2 class="mag-rail-title" id="rail-latest">Latest articles</h2>
+                            <ul class="mag-rail-list">
+                                <li>
+                                    <a href="on-premise-ai-for-business.html">
+                                        <span class="mag-rail-headline">Your Data Is Leaving the Building: The Business Case for On-Premise AI</span>
+                                        <time datetime="2026-11-13">Nov 13, 2026</time>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="llm-cost-trap-hiring-developer.html">
+                                        <span class="mag-rail-headline">The LLM Cost Trap: Why Relying on AI Can Cost More Than Hiring a Developer</span>
+                                        <time datetime="2026-05-06">May 6, 2026</time>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="how-ai-agents-save-time-in-sales-support-and-operations.html">
+                                        <span class="mag-rail-headline">How AI Agents Save Time in Sales, Support, and Operations</span>
+                                        <time datetime="2026-04-29">Apr 29, 2026</time>
+                                    </a>
+                                </li>
+                            </ul>
+                            <a href="/blog" class="mag-rail-all">All articles &rarr;</a>
+                        </section>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+          <footer class="footer-section">
+                    <div class="footer-wrapper">
+                        <p class="footer-copyright">© 2026 Desoto Bits and Bytes LLC. All rights reserved.</p>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/p/Desoto-Bits-Bytes-LLC-61560805109211/" class="social-link">
+                                <img src="../images/socials/facebook-1-svgrepo-com.svg" alt="Desoto Bits & Bytes Facebook Profile" class="social-icon">
+                            </a>
+                            <a href="https://www.linkedin.com/company/desoto-bits-bytes/" class="social-link">
+                                <img src="../images/socials/linkedin-1-svgrepo-com.svg" alt="Desoto Bits & Bytes LinkedIn Profile" class="social-icon">
+                            </a>
+                            <a href="https://www.google.com/search?q=desoto+bits+and+bytes&sca_esv=f3fadf7a9157dba4&sxsrf=AE3TifObj9EwfOUsVn3T0m2vkMBPyDt0pg%3A1762600976301&source=hp&ei=ECgPaZmVD9KBqtsPidfviAc&iflsig=AOw8s4IAAAAAaQ82IFmrMfJNu5_J_qQTrinZjFQviXzN&oq=desoto&gs_lp=Egdnd3Mtd2l6IgZkZXNvdG8qAggAMgQQIxgnMgQQIxgnMgQQIxgnMg4QLhiABBixAxjHARivATIIEAAYgAQYsQMyEBAuGIAEGBQYhwIYxwEYrwEyEBAuGIAEGBQYhwIYxwEYrwEyDhAuGIAEGMcBGI4FGK8BMgUQABiABDIIEC4YgAQYsQNIlg9QAFjCA3AAeACQAQCYAWqgAc8EqgEDMy4zuAEByAEA-AEBmAIGoALbBMICCxAAGIAEGJECGIoFwgILEAAYgAQYsQMYgwHCAg4QLhiABBixAxjRAxjHAcICCxAuGIAEGNEDGMcBwgIREC4YgAQYsQMY0QMYgwEYxwHCAgsQLhiABBixAxiDAcICChAAGIAEGEMYigXCAhYQLhiABBixAxjRAxhDGIMBGMcBGIoFwgIQEC4YgAQYQxjHARiKBRivAcICERAuGIAEGJECGMcBGIoFGK8BwgITEC4YgAQYFBiHAhjHARiOBRivAcICCxAuGIAEGMcBGK8BwgIOEAAYgAQYkQIYsQMYigWYAwCSBwMzLjOgB_V1sgcDMy4zuAfbBMIHAzAuNsgHCQ&sclient=gws-wiz" class="social-link">
+                                <img src="../images/socials/google-svgrepo-com.svg" alt="Google Business Profile" class="social-icon">
+                            </a>
+                        </div>
+                        <div class="footer-links">
+                            <a href="https://www.freeprivacypolicy.com/live/b6693b85-aefd-4a64-bca6-1269b1a274ef" class="footer-link">Privacy Policy</a>
+                            <a href="https://www.termsfeed.com/live/92d8be9e-76e1-4b92-8653-7215d6ef66c7" class="footer-link">Terms of Service</a>
+                        </div>
+                    </div>
+        </footer>
+
+    <script src="post.js"></script>
+    <script src="../chatbot.js"></script>
+</body>
+</html>

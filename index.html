@@ -15,7 +15,10 @@
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
     <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="./styles.css?v=particle-duck">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css?v=blog-preview">
 
     <!-- Preload critical fonts to remove render-blocking chain -->
     <link rel="preload" href="./fonts/Inter_Tight/static/InterTight-Regular.ttf" as="font" type="font/ttf" crossorigin>
@@ -1121,34 +1124,38 @@
                 <!-- Blog Section -->
                 <section class="blog-preview-section" id="blog">
                     <div class="blog-preview-wrapper">
-                        <div class="blog-preview-header">
-                            <h2 class="blog-preview-title">Latest Blog Post</h2>
-                            <p class="blog-preview-subtitle">Insights, guides, and tips to help grow your business</p>
-                        </div>
-                        
-                        <div class="blog-preview-content">
-                            <a href="./blog/on-premise-ai-for-business.html" class="blog-preview-card">
-                                <div class="blog-preview-image">
-                                    <img src="./images/web_servers.jpg" alt="Your Data Is Leaving the Building: The Business Case for On-Premise AI" loading="lazy">
-                                    <span class="blog-preview-badge">Latest Article</span>
-                                </div>
-                                <div class="blog-preview-card-body">
-                                    <h3 class="blog-preview-card-title">Your Data Is Leaving the Building: The Business Case for On-Premise AI</h3>
-                                    <p class="blog-preview-card-excerpt">Every prompt your team types into a public AI tool leaves your building. Here's how on-premise AI works, what it really costs, who it's for, and how to tell if your business is ready for it.</p>
-                                    <div class="blog-preview-card-footer">
-                                        <div class="blog-preview-author">
-                                            <img src="./images/erick.webp" alt="Erick Crowne" class="blog-preview-author-img" loading="lazy">
-                                            <div class="blog-preview-author-info">
-                                                <span class="blog-preview-author-name">Erick Crowne</span>
-                                                <span class="blog-preview-date">Nov 13, 2026 · 10 min read</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
+                        <div class="blog-preview-issue">
+                            <span>The Bits &amp; Bytes Blog</span>
+                            <span>Latest article</span>
                         </div>
 
-                        <a href="./blog/" class="blog-preview-cta">View All Articles</a>
+                        <div class="blog-preview-header">
+                            <h2 class="blog-preview-title">From the Blog</h2>
+                            <p class="blog-preview-subtitle">Straight talk about building software that actually works for your business.</p>
+                        </div>
+
+                        <!-- Latest post. Update when a new post is published. -->
+                        <a href="./blog/did-ai-crack-rsa-2048-encryption.html" class="blog-preview-card">
+                            <div class="blog-preview-image">
+                                <img src="./images/hacker.jpeg" alt="A person in a dark hoodie typing at a desk with three monitors showing green code." loading="lazy">
+                            </div>
+                            <div class="blog-preview-card-body">
+                                <p class="blog-preview-kicker">Security &middot; AI &amp; Automation</p>
+                                <h3 class="blog-preview-card-title">Did AI Crack RSA-2048 Encryption? No. Here's What Really Happened</h3>
+                                <p class="blog-preview-card-excerpt">A rumor said AI had cracked RSA-2048. It hadn't. Here's what two AI labs really found, what's hype, and why your data is still safe today.</p>
+                                <div class="blog-preview-author">
+                                    <img src="./images/erick.webp" alt="" class="blog-preview-author-img" width="48" height="48" loading="lazy">
+                                    <div class="blog-preview-author-info">
+                                        <span class="blog-preview-author-name">By Erick Crowne</span>
+                                        <span class="blog-preview-date"><time datetime="2026-12-13">December 13, 2026</time> &middot; 8 min read</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+
+                        <div class="blog-preview-footer">
+                            <a href="./blog/" class="blog-preview-cta">View all articles</a>
+                        </div>
                     </div>
                 </section>
 
