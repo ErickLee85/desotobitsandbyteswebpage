@@ -132,61 +132,10 @@ async function submitContactForm(contactForm) {
     }
 }
 
-// Mobile Menu Toggle
+// Mobile menu open/close is handled by components/site-header.js
 document.addEventListener('DOMContentLoaded', () => {
     // Initialize Turnstile
     initializeTurnstile();
-
-    const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
-    const mobileMenu = document.querySelector('.mobile-menu');
-
-    if (mobileMenuToggle && mobileMenu) {
-        mobileMenuToggle.addEventListener('click', () => {
-            mobileMenuToggle.classList.toggle('active');
-            mobileMenu.classList.toggle('active');
-            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
-        });
-
-        // Close mobile menu when clicking a link (except dropdown toggle)
-        const mobileMenuLinks = document.querySelectorAll('.mobile-menu nav a');
-        mobileMenuLinks.forEach(link => {
-            if (!link.classList.contains('mobile-services-toggle')) {
-                link.addEventListener('click', () => {
-                    mobileMenuToggle.classList.remove('active');
-                    mobileMenu.classList.remove('active');
-                    document.body.style.overflow = '';
-                });
-            }
-        });
-    }
-
-    // Mobile services dropdown toggle
-    const mobileServicesToggle = document.querySelector('.mobile-services-toggle');
-    const mobileMenuDropdown = document.querySelector('.mobile-menu-dropdown');
-    const mobileDropdownArrow = document.querySelector('.mobile-dropdown-arrow');
-
-    if (mobileServicesToggle && mobileMenuDropdown) {
-        mobileServicesToggle.addEventListener('click', (e) => {
-            e.preventDefault();
-            mobileMenuDropdown.classList.toggle('active');
-            if (mobileDropdownArrow) {
-                mobileDropdownArrow.classList.toggle('rotated');
-            }
-        });
-
-        // Close mobile menu when clicking submenu links
-        const submenuLinks = document.querySelectorAll('.mobile-submenu-link');
-        submenuLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
-                const mobileMenu = document.querySelector('.mobile-menu');
-                if (mobileMenuToggle) mobileMenuToggle.classList.remove('active');
-                if (mobileMenu) mobileMenu.classList.remove('active');
-                mobileMenuDropdown.classList.remove('active');
-                document.body.style.overflow = '';
-            });
-        });
-    }
 
     // Desktop services dropdown toggle
     const desktopServicesLink = document.querySelector('.nav-dropdown > .service-link');

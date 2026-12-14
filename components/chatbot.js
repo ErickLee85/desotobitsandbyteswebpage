@@ -1,6 +1,7 @@
 (function () {
+    // Site root (this file lives in /components/).
     const CHATBOT_ASSET_BASE = new URL(
-        '.',
+        '..',
         document.currentScript?.src || window.location.href
     );
 
