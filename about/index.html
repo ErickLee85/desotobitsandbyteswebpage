@@ -17,7 +17,7 @@
     <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
     <link rel="shortcut icon" href="../images/favicon.ico" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../styles.css?v=compact-nav">
+    <link rel="stylesheet" href="../styles.css?v=site-footer">
     <script>
         document.documentElement.classList.add('fonts-loading');
         (document.fonts && document.fonts.ready
@@ -25,7 +25,7 @@
             : Promise.resolve()
         ).then(function () { document.documentElement.classList.remove('fonts-loading'); });
     </script>
-    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="about.css?v=plain-profile">
     <link rel="canonical" href="https://www.desotobitsandbytes.com/about">
 
     <meta property="og:type" content="website">
@@ -145,6 +145,7 @@
                         </a>
                     </div>
                 </div>
+                <a href="/about">About</a>
                 <a href="/contact">Contact</a>
                 <a href="/blog">Blog</a>
             </nav>
@@ -161,6 +162,7 @@
             <a href="/api" class="mobile-menu-link mobile-service-link">APIs</a>
             <a href="/ai_integration" class="mobile-menu-link mobile-service-link">AI Integrations</a>
             <a href="/on-premise-ai" class="mobile-menu-link mobile-service-link">On-Premise AI</a>
+            <a href="/about" class="mobile-menu-link">About</a>
             <a href="/contact" class="mobile-menu-link">Contact</a>
             <a href="/blog" class="mobile-menu-link">Blog</a>
         </nav>
@@ -170,188 +172,139 @@
     <div id="smooth-wrapper">
         <div id="smooth-content">
 
-            <section class="about-hero">
-                <div class="about-hero-container">
-                    <div class="about-hero-text">
-                        <p class="about-hero-eyebrow">About</p>
-                        <h1 class="about-hero-title">Veteran-built software for the <span>Mid-South.</span></h1>
-                        <p class="about-hero-subtext">
-                            I'm Erick Crowne, founder of Desoto Bits &amp; Bytes. From the battlefield to the codebase, I bring discipline, precision, and an unrelenting commitment to mission success — building software that actually works for the businesses I serve.
-                        </p>
-                        <div class="about-hero-meta">
-                            <span class="about-tag">US Army Combat Veteran</span>
-                            <span class="about-tag">2 Iraq Deployments</span>
-                            <span class="about-tag">5+ Years Coding</span>
-                            <span class="about-tag">Olive Branch, MS</span>
+            <main class="about-page">
+                <div class="about-layout">
+                    <article class="about-article">
+                        <div class="about-intro">
+                            <p class="about-eyebrow">About Desoto Bits &amp; Bytes</p>
+                            <h1>Custom software for businesses ready to work smarter.</h1>
+                            <p class="about-lede">
+                                Desoto Bits &amp; Bytes designs and develops the websites,
+                                applications, and connected systems that help businesses operate
+                                more efficiently and grow with confidence.
+                            </p>
                         </div>
-                        <div class="about-hero-cta">
-                            <button class="about-cta getQuoteBtn">Start a project</button>
-                            <a href="/contact" class="about-cta-ghost">Get in touch</a>
-                        </div>
-                    </div>
-                    <div class="about-hero-portrait">
-                        <img src="../images/erick.webp" alt="Erick Crowne, founder of Desoto Bits & Bytes">
-                        <div class="about-hero-badge">
-                            <div>
-                                <strong>ERICK CROWNE</strong>
-                                <span>Founder &amp; Lead Developer</span>
+
+                        <section class="about-capabilities" aria-labelledby="capabilities-heading">
+                            <h2 id="capabilities-heading">What we build</h2>
+                            <div class="about-capability-grid">
+                                <div>
+                                    <span>01</span>
+                                    <h3>Business Software</h3>
+                                    <p>Custom platforms, dashboards, portals, CRMs, and workflow tools built around how your team works.</p>
+                                </div>
+                                <div>
+                                    <span>02</span>
+                                    <h3>Web &amp; Mobile</h3>
+                                    <p>Professional websites and responsive applications designed for your customers and day-to-day operations.</p>
+                                </div>
+                                <div>
+                                    <span>03</span>
+                                    <h3>Connected Systems</h3>
+                                    <p>APIs and AI integrations that connect your tools, automate repetitive work, and keep information moving.</p>
+                                </div>
                             </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+                        </section>
 
-            <section class="about-stats" aria-label="Key facts">
-                <div class="about-stats-grid">
-                    <div class="about-stat">
-                        <div class="about-stat-number">5<span>+</span></div>
-                        <div class="about-stat-label">Years Coding</div>
-                    </div>
-                    <div class="about-stat">
-                        <div class="about-stat-number">2</div>
-                        <div class="about-stat-label">Combat Deployments</div>
-                    </div>
-                    <div class="about-stat">
-                        <div class="about-stat-number">5</div>
-                        <div class="about-stat-label">Service Lines</div>
-                    </div>
-                    <div class="about-stat">
-                        <div class="about-stat-number">1<span>00%</span></div>
-                        <div class="about-stat-label">Veteran Owned</div>
-                    </div>
-                </div>
-            </section>
+                        <section class="about-company-note" aria-labelledby="company-note-heading">
+                            <h2 id="company-note-heading">Built personally. Delivered professionally.</h2>
+                            <p>
+                                Founded in 2022 by Erick Crowne, Desoto Bits &amp; Bytes is a
+                                veteran-owned company based in Olive Branch, Mississippi. Erick is a
+                                U.S. Army combat veteran and a graduate of The Tech Academy, where he
+                                earned a software engineering certification with honors.
+                            </p>
+                            <p>
+                                Clients work directly with the developer throughout planning,
+                                development, launch, and support—without handoffs or unnecessary layers.
+                            </p>
+                        </section>
+                    </article>
 
-            <section class="about-story" aria-labelledby="about-story-heading">
-                <div class="about-story-container">
-                    <p class="about-section-label">My Story</p>
-                    <div class="about-story-content">
-                        <h2 id="about-story-heading">From the Army to architecting software.</h2>
-                        <p>
-                            I served as a soldier in the United States Army and deployed twice to Iraq during the war. The military taught me how to operate under pressure, lead small teams, and ship the mission no matter how rough the conditions. Those lessons are the foundation of how I run <strong>Desoto Bits &amp; Bytes</strong> today.
-                        </p>
-                        <p>
-                            After transitioning out of service, I picked up code and never put it down. Over the last <strong>five years</strong> I've shipped real software for real customers — from polished mobile apps and complex web applications to fast company websites, custom API integrations, and AI-powered automations.
-                        </p>
-                        <p>
-                            Today I'm based in Olive Branch, MS, partnering with businesses across DeSoto County, Memphis, and the wider Mid-South. Every project gets the same thing: clear communication, honest pricing, and software built to last.
-                        </p>
-                    </div>
-                </div>
-            </section>
+                    <aside class="about-sidebar" aria-label="Company information">
+                        <section class="about-sidebar-card">
+                            <h2>Company Overview</h2>
+                            <dl>
+                                <div><dt>Founded</dt><dd>2022</dd></div>
+                                <div><dt>Owner</dt><dd>Erick Crowne</dd></div>
+                                <div><dt>Based In</dt><dd>Olive Branch, Mississippi</dd></div>
+                                <div><dt>Service Area</dt><dd>DeSoto County and the Mid-South</dd></div>
+                                <div><dt>Status</dt><dd>Veteran owned</dd></div>
+                            </dl>
+                        </section>
 
-            <section class="about-pillars" aria-labelledby="about-pillars-heading">
-                <div class="about-pillars-header">
-                    <h2 id="about-pillars-heading">What I build</h2>
-                    <p>End-to-end software, designed and engineered in-house. No outsourcing, no middlemen — just one developer accountable from kickoff to launch.</p>
-                </div>
-                <div class="about-pillars-grid">
-                    <div class="about-pillar">
-                        <div class="about-pillar-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px"><path d="M280-40q-33 0-56.5-23.5T200-120v-720q0-33 23.5-56.5T280-920h400q33 0 56.5 23.5T760-840v720q0 33-23.5 56.5T680-40H280Zm0-120v40h400v-40H280Zm200-20q17 0 28.5-11.5T520-220q0-17-11.5-28.5T480-260q-17 0-28.5 11.5T440-220q0 17 11.5 28.5T480-180Zm-200-60h400v-560H280v560Z"/></svg>
-                        </div>
-                        <h3>Mobile Apps</h3>
-                        <p>Native-feel iOS &amp; Android apps that put your business in your customer's pocket.</p>
-                    </div>
-                    <div class="about-pillar">
-                        <div class="about-pillar-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px"><path d="M160-120q-33 0-56.5-23.5T80-200v-560q0-33 23.5-56.5T160-840h640q33 0 56.5 23.5T880-760v560q0 33-23.5 56.5T800-120H160Zm0-80h640v-440H160v440Zm0-520h640v-40H160v40Z"/></svg>
-                        </div>
-                        <h3>Web Applications</h3>
-                        <p>Custom dashboards, portals, and SaaS tools that automate what slows your team down.</p>
-                    </div>
-                    <div class="about-pillar">
-                        <div class="about-pillar-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px"><path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-82q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Z"/></svg>
-                        </div>
-                        <h3>Company Websites</h3>
-                        <p>Fast, SEO-ready websites built for local visibility and credibility, not template fluff.</p>
-                    </div>
-                    <div class="about-pillar">
-                        <div class="about-pillar-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px"><path d="M280-280h400v-80H280v80Zm0-160h400v-80H280v80Zm-80 320q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Z"/></svg>
-                        </div>
-                        <h3>API Integrations</h3>
-                        <p>Connect Stripe, QuickBooks, CRMs, and the tools your business already runs on.</p>
-                    </div>
-                    <div class="about-pillar">
-                        <div class="about-pillar-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px"><path d="M160-360q-50 0-85-35t-35-85q0-50 35-85t85-35v-80q0-33 23.5-56.5T240-760h120q0-50 35-85t85-35q50 0 85 35t35 85h120q33 0 56.5 23.5T800-680v80q50 0 85 35t35 85q0 50-35 85t-85 35v160q0 33-23.5 56.5T720-120H240q-33 0-56.5-23.5T160-200v-160Zm200-80q25 0 42.5-17.5T420-500q0-25-17.5-42.5T360-560q-25 0-42.5 17.5T300-500q0 25 17.5 42.5T360-440Zm240 0q25 0 42.5-17.5T660-500q0-25-17.5-42.5T600-560q-25 0-42.5 17.5T540-500q0 25 17.5 42.5T600-440ZM320-280h320v-80H320v80Z"/></svg>
-                        </div>
-                        <h3>AI Integrations</h3>
-                        <p>ChatGPT, OpenAI, and custom models embedded into your workflows — cloud or on-premise.</p>
-                    </div>
-                    <div class="about-pillar">
-                        <div class="about-pillar-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px"><path d="M438-226 296-368l58-58 84 84 168-168 58 58-226 226ZM480-80q-139-35-229.5-159.5T160-516v-244l320-120 320 120v244q0 152-90.5 276.5T480-80Z"/></svg>
-                        </div>
-                        <h3>Long-Term Support</h3>
-                        <p>I stay with you after launch — maintenance, monitoring, and iteration as your business grows.</p>
-                    </div>
-                </div>
-            </section>
+                        <section class="about-sidebar-card">
+                            <h2>Core Services</h2>
+                            <ul>
+                                <li><a href="/mobile-apps">Mobile Applications</a></li>
+                                <li><a href="/web-applications">Web Applications</a></li>
+                                <li><a href="/company-websites">Company Websites</a></li>
+                                <li><a href="/api">API Development</a></li>
+                                <li><a href="/ai_integration">AI Integrations</a></li>
+                            </ul>
+                        </section>
 
-            <section class="about-timeline-section" aria-labelledby="about-timeline-heading">
-                <div class="about-timeline-header">
-                    <h2 id="about-timeline-heading">The journey so far</h2>
-                    <p>From combat boots to keyboards.</p>
+                        <section class="about-sidebar-card">
+                            <h2>Contact</h2>
+                            <p>For project inquiries and general questions:</p>
+                            <a class="about-sidebar-link" href="/contact">Contact Desoto Bits &amp; Bytes</a>
+                        </section>
+                    </aside>
                 </div>
-                <div class="about-timeline">
-                    <div class="about-timeline-item">
-                        <div class="about-timeline-year">U.S. Army</div>
-                        <h3>Combat service in Iraq</h3>
-                        <p>Two combat deployments during the Iraq War. Learned what it means to lead, execute under pressure, and finish what you start.</p>
-                    </div>
-                    <div class="about-timeline-item">
-                        <div class="about-timeline-year">After Service</div>
-                        <h3>Pivoted into software</h3>
-                        <p>Taught myself to code and committed to the craft full-time. Five years of shipping production software for paying customers.</p>
-                    </div>
-                    <div class="about-timeline-item">
-                        <div class="about-timeline-year">Now</div>
-                        <h3>Founded Desoto Bits &amp; Bytes</h3>
-                        <p>Veteran-owned software studio in Olive Branch, MS — building mobile apps, web apps, websites, APIs, and AI integrations for businesses across the Mid-South.</p>
-                    </div>
-                </div>
-            </section>
-
-            <section class="about-values" aria-label="Operating principles">
-                <blockquote>
-                    Mission first. People always. Software that ships and keeps shipping.
-                </blockquote>
-                <cite>&mdash; Erick Crowne, Founder</cite>
-            </section>
-
-            <section class="about-cta-banner">
-                <div class="about-cta-banner-inner">
-                    <div class="about-cta-banner-text">
-                        <h2>Have a project in mind?</h2>
-                        <p>Tell me about your business and what you're trying to build. Free consultation, honest answers, no pressure.</p>
-                    </div>
-                    <button class="about-cta getQuoteBtn">Start a project</button>
-                </div>
-            </section>
+            </main>
 
             <footer class="footer-section">
-                <div class="footer-wrapper">
-                    <p class="footer-copyright">© 2026 Desoto Bits and Bytes LLC. All rights reserved.</p>
-                    <div class="social-links">
-                        <a href="https://www.facebook.com/p/Desoto-Bits-Bytes-LLC-61560805109211/" class="social-link">
-                            <img src="../images/socials/facebook-1-svgrepo-com.svg" alt="Desoto Bits & Bytes Facebook Profile" class="social-icon">
-                        </a>
-                        <a href="https://www.linkedin.com/company/desoto-bits-bytes/" class="social-link">
-                            <img src="../images/socials/linkedin-1-svgrepo-com.svg" alt="Desoto Bits & Bytes LinkedIn Profile" class="social-icon">
-                        </a>
-                        <a href="https://www.google.com/search?q=desoto+bits+and+bytes" class="social-link">
-                            <img src="../images/socials/google-svgrepo-com.svg" alt="Google Business Profile" class="social-icon">
-                        </a>
-                    </div>
-                    <div class="footer-links">
-                        <a href="https://www.freeprivacypolicy.com/live/b6693b85-aefd-4a64-bca6-1269b1a274ef" class="footer-link">Privacy Policy</a>
-                        <a href="https://www.termsfeed.com/live/92d8be9e-76e1-4b92-8653-7215d6ef66c7" class="footer-link">Terms of Service</a>
-                    </div>
-                </div>
-            </footer>
+    <div class="footer-wrapper">
+        <div class="footer-brand">
+            <a href="/" class="footer-logo" aria-label="Desoto Bits and Bytes home">
+                <img src="../images/logo_light.png" alt="Desoto Bits and Bytes" loading="lazy">
+            </a>
+            <p class="footer-brand-description">Veteran-owned software development company building mobile apps, web applications, company websites, APIs, and AI integrations for businesses across the Mid-South.</p>
+            <div class="social-links" aria-label="Social media links">
+                <a href="https://www.facebook.com/p/Desoto-Bits-Bytes-LLC-61560805109211/" class="social-link" aria-label="Desoto Bits and Bytes on Facebook">
+                    <img src="../images/socials/facebook-1-svgrepo-com.svg" alt="" class="social-icon" loading="lazy">
+                </a>
+                <a href="https://www.linkedin.com/company/desoto-bits-bytes/" class="social-link" aria-label="Desoto Bits and Bytes on LinkedIn">
+                    <img src="../images/socials/linkedin-1-svgrepo-com.svg" alt="" class="social-icon" loading="lazy">
+                </a>
+                <a href="https://www.google.com/search?q=Desoto+Bits+and+Bytes" class="social-link" aria-label="Desoto Bits and Bytes on Google">
+                    <img src="../images/socials/google-svgrepo-com.svg" alt="" class="social-icon" loading="lazy">
+                </a>
+            </div>
+        </div>
+        <nav class="footer-column" aria-label="Services">
+            <h2 class="footer-heading">Services</h2>
+            <a href="/mobile-apps">Mobile Apps</a>
+            <a href="/web-applications">Web Applications</a>
+            <a href="/company-websites">Company Websites</a>
+            <a href="/api">API Development</a>
+            <a href="/ai_integration">AI Integrations</a>
+            <a href="/on-premise-ai">On-Premise AI</a>
+        </nav>
+        <nav class="footer-column" aria-label="Company">
+            <h2 class="footer-heading">Company</h2>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/blog">Blog</a>
+            <a href="/contact">Contact</a>
+            <a href="/auth/login/">Client Portal</a>
+        </nav>
+        <div class="footer-column">
+            <h2 class="footer-heading">Contact</h2>
+            <a href="tel:16629321047">(662) 932-1047</a>
+            <a href="mailto:letsbuildsomething@desotobitsandbytes.com">letsbuildsomething@desotobitsandbytes.com</a>
+            <p>Olive Branch, Mississippi</p>
+            <p>Mon-Fri: 7:00 AM-7:00 PM<br>Sat-Sun: 8:00 AM-5:00 PM</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p class="footer-copyright">© 2026 Desoto Bits and Bytes LLC. All rights reserved.</p>
+        <div class="footer-links" aria-label="Legal links">
+            <a href="https://www.freeprivacypolicy.com/live/b6693b85-aefd-4a64-bca6-1269b1a274ef" class="footer-link">Privacy Policy</a>
+            <a href="https://www.termsfeed.com/live/92d8be9e-76e1-4b92-8653-7215d6ef66c7" class="footer-link">Terms of Service</a>
+        </div>
+    </div>
+</footer>
         </div>
     </div>
 

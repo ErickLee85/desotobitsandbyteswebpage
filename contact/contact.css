@@ -1,6 +1,6 @@
 .contact-page {
-    min-height: calc(100vh - 73px);
-    padding: 8rem 5% 5rem;
+    min-height:100vh;
+    padding: 10rem 5% 5rem;
     background:
         radial-gradient(circle at 15% 20%, rgba(0, 145, 255, 0.1), transparent 30%),
         radial-gradient(circle at 85% 80%, rgba(0, 145, 255, 0.06), transparent 28%),
@@ -14,6 +14,7 @@
     grid-template-columns: minmax(0, 1.08fr) minmax(380px, 0.92fr);
     gap: 3.5rem;
     align-items: start;
+
 }
 
 .contact-details {

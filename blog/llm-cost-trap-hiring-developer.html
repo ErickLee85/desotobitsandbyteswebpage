@@ -35,7 +35,7 @@
     <link rel="shortcut icon" href="../images/favicon.ico" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="blog.css?v=3">
-    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../styles.css?v=site-footer">
     <script>
         document.documentElement.classList.add('fonts-loading');
         (document.fonts && document.fonts.ready
@@ -423,25 +423,57 @@
 
     <!-- Footer -->
     <footer class="footer-section">
-        <div class="footer-wrapper">
-            <p class="footer-copyright">© 2026 Desoto Bits and Bytes LLC. All rights reserved.</p>
-            <div class="social-links">
-                <a href="https://www.facebook.com/p/Desoto-Bits-Bytes-LLC-61560805109211/" class="social-link">
-                    <img src="../images/socials/facebook-1-svgrepo-com.svg" alt="Desoto Bits & Bytes Facebook Profile" class="social-icon">
+    <div class="footer-wrapper">
+        <div class="footer-brand">
+            <a href="/" class="footer-logo" aria-label="Desoto Bits and Bytes home">
+                <img src="../images/logo_light.png" alt="Desoto Bits and Bytes" loading="lazy">
+            </a>
+            <p class="footer-brand-description">Veteran-owned software development company building mobile apps, web applications, company websites, APIs, and AI integrations for businesses across the Mid-South.</p>
+            <div class="social-links" aria-label="Social media links">
+                <a href="https://www.facebook.com/p/Desoto-Bits-Bytes-LLC-61560805109211/" class="social-link" aria-label="Desoto Bits and Bytes on Facebook">
+                    <img src="../images/socials/facebook-1-svgrepo-com.svg" alt="" class="social-icon" loading="lazy">
                 </a>
-                <a href="https://www.linkedin.com/company/desoto-bits-bytes/" class="social-link">
-                    <img src="../images/socials/linkedin-1-svgrepo-com.svg" alt="Desoto Bits & Bytes LinkedIn Profile" class="social-icon">
+                <a href="https://www.linkedin.com/company/desoto-bits-bytes/" class="social-link" aria-label="Desoto Bits and Bytes on LinkedIn">
+                    <img src="../images/socials/linkedin-1-svgrepo-com.svg" alt="" class="social-icon" loading="lazy">
                 </a>
-                <a href="https://www.google.com/search?q=desoto+bits+and+bytes&sca_esv=f3fadf7a9157dba4&sxsrf=AE3TifObj9EwfOUsVn3T0m2vkMBPyDt0pg%3A1762600976301&source=hp&ei=ECgPaZmVD9KBqtsPidfviAc&iflsig=AOw8s4IAAAAAaQ82IFmrMfJNu5_J_qQTrinZjFQviXzN&oq=desoto&gs_lp=Egdnd3Mtd2l6IgZkZXNvdG8qAggAMgQQIxgnMgQQIxgnMgQQIxgnMg4QLhiABBixAxjHARivATIIEAAYgAQYsQMyEBAuGIAEGBQYhwIYxwEYrwEyEBAuGIAEGBQYhwIYxwEYrwEyDhAuGIAEGMcBGI4FGK8BMgUQABiABDIIEC4YgAQYsQNIlg9QAFjCA3AAeACQAQCYAWqgAc8EqgEDMy4zuAEByAEA-AEBmAIGoALbBMICCxAAGIAEGJECGIoFwgILEAAYgAQYsQMYgwHCAg4QLhiABBixAxjRAxjHAcICCxAuGIAEGNEDGMcBwgIREC4YgAQYsQMY0QMYgwEYxwHCAgsQLhiABBixAxiDAcICChAAGIAEGEMYigXCAhYQLhiABBixAxjRAxhDGIMBGMcBGIoFwgIQEC4YgAQYQxjHARiKBRivAcICERAuGIAEGJECGMcBGIoFGK8BwgITEC4YgAQYFBiHAhjHARiOBRivAcICCxAuGIAEGMcBGK8BwgIOEAAYgAQYkQIYsQMYigWYAwCSBwMzLjOgB_V1sgcDMy4zuAfbBMIHAzAuNsgHCQ&sclient=gws-wiz" class="social-link">
-                    <img src="../images/socials/google-svgrepo-com.svg" alt="Google Business Profile" class="social-icon">
+                <a href="https://www.google.com/search?q=Desoto+Bits+and+Bytes" class="social-link" aria-label="Desoto Bits and Bytes on Google">
+                    <img src="../images/socials/google-svgrepo-com.svg" alt="" class="social-icon" loading="lazy">
                 </a>
-            </div>
-            <div class="footer-links">
-                <a href="https://www.freeprivacypolicy.com/live/b6693b85-aefd-4a64-bca6-1269b1a274ef" class="footer-link">Privacy Policy</a>
-                <a href="https://www.termsfeed.com/live/92d8be9e-76e1-4b92-8653-7215d6ef66c7" class="footer-link">Terms of Service</a>
             </div>
         </div>
-    </footer>
+        <nav class="footer-column" aria-label="Services">
+            <h2 class="footer-heading">Services</h2>
+            <a href="/mobile-apps">Mobile Apps</a>
+            <a href="/web-applications">Web Applications</a>
+            <a href="/company-websites">Company Websites</a>
+            <a href="/api">API Development</a>
+            <a href="/ai_integration">AI Integrations</a>
+            <a href="/on-premise-ai">On-Premise AI</a>
+        </nav>
+        <nav class="footer-column" aria-label="Company">
+            <h2 class="footer-heading">Company</h2>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/blog">Blog</a>
+            <a href="/contact">Contact</a>
+            <a href="/auth/login/">Client Portal</a>
+        </nav>
+        <div class="footer-column">
+            <h2 class="footer-heading">Contact</h2>
+            <a href="tel:16629321047">(662) 932-1047</a>
+            <a href="mailto:letsbuildsomething@desotobitsandbytes.com">letsbuildsomething@desotobitsandbytes.com</a>
+            <p>Olive Branch, Mississippi</p>
+            <p>Mon-Fri: 7:00 AM-7:00 PM<br>Sat-Sun: 8:00 AM-5:00 PM</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p class="footer-copyright">© 2026 Desoto Bits and Bytes LLC. All rights reserved.</p>
+        <div class="footer-links" aria-label="Legal links">
+            <a href="https://www.freeprivacypolicy.com/live/b6693b85-aefd-4a64-bca6-1269b1a274ef" class="footer-link">Privacy Policy</a>
+            <a href="https://www.termsfeed.com/live/92d8be9e-76e1-4b92-8653-7215d6ef66c7" class="footer-link">Terms of Service</a>
+        </div>
+    </div>
+</footer>
 
     <script src="post.js"></script>
     <script src="../chatbot.js"></script>
